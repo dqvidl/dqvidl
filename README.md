@@ -1,9 +1,8 @@
 ## hey! i'm david.
 
-cs + math @ uwaterloo
-
 currently:
 
+@ cs + math @ uwaterloo
 @ [Axiom](https://axiommath.ai/)
 
 previously:
