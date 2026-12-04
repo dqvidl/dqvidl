@@ -2,7 +2,7 @@
 
 currently:
 
-@ cs + math @ uwaterloo
+@ uwaterloo \
 @ [Axiom](https://axiommath.ai/)
 
 previously:
