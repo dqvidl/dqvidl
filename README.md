@@ -2,7 +2,7 @@
 
 currently:
 
-@ uwaterloo \
+@ [uwaterloo](https://uwaterloo.ca/)
 @ [Axiom](https://axiommath.ai/)
 
 previously:
