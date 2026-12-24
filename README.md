@@ -3,10 +3,10 @@
 currently:
 
 @ [uwaterloo](https://uwaterloo.ca/) \
-@ [Axiom](https://axiommath.ai/)
 
 previously:
 
+@ [Axiom](https://axiommath.ai/)
 @ [Mercor](https://www.mercor.com/)
 
 <!--
