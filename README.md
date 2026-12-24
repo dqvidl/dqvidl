@@ -6,7 +6,7 @@ currently:
 
 previously:
 
-@ [Axiom](https://axiommath.ai/)
+@ [Axiom](https://axiommath.ai/) \
 @ [Mercor](https://www.mercor.com/)
 
 <!--
