@@ -2,7 +2,7 @@
 
 currently:
 
-@ [uwaterloo](https://uwaterloo.ca/) \
+@ [uwaterloo](https://uwaterloo.ca/)
 
 previously:
 
